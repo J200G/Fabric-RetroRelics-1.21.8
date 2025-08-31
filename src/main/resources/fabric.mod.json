@@ -1,0 +1,40 @@
+ {
+	"schemaVersion": 1,
+	"id": "retrorelics",
+	"version": "${version}",
+	"name": "Retro Relics",
+	"description": "This is my first time creating a mod",
+	"authors": [
+		"J2"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/retrorelics/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.j2.retrorelics.RetroRelics"
+		],
+        "client": [
+         "net.j2.retrorelics.RetroRelicsClient"
+        ],
+		"fabric-datagen": [
+			"net.j2.retrorelics.RetroRelicsDataGenerator"
+		]
+	},
+	"mixins": [
+		"retrorelics.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
